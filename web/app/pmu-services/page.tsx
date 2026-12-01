@@ -10,9 +10,9 @@ import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { getBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Permanent Makeup (PMU) & Microblading Services Bangalore",
+  title: "PMU & Microblading Services Bangalore",
   description:
-    "Explore clinical PMU services at Crown Celebrity Aesthetic in Jayanagar, Bengaluru: eyebrow microblading, ombré powder brows, lip tinting, and scalp micropigmentation (SMP).",
+    "Clinical PMU in Jayanagar, Bengaluru: eyebrow microblading, ombré powder brows, lip tinting and scalp micropigmentation (SMP) at Crown Celebrity Aesthetic.",
   keywords: [
     "PMU Bangalore",
     "permanent makeup Bangalore",

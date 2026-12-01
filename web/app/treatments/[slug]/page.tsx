@@ -21,6 +21,10 @@ import {
 } from "@/lib/schema";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
 
+/** Trim to a SERP-friendly meta description length at a word boundary. */
+const clip = (s: string, max = 158) =>
+  s.length <= max ? s : `${s.slice(0, s.lastIndexOf(" ", max - 1)).replace(/[\s,;:.\-–—]+$/, "")}…`;
+
 export function generateStaticParams() {
   return treatments.map((t) => ({ slug: t.slug }));
 }
@@ -35,8 +39,10 @@ export async function generateMetadata({
   if (!treatment) return { title: "Treatment Not Found" };
 
   const image = getTreatmentImage(treatment);
-  const title = `${treatment.name} in Bangalore — ${SITE_NAME}`;
-  const description = `${treatment.description} Consult certified trichologists & cosmetologists at Crown Celebrity Aesthetic in Jayanagar 9th Block, Bengaluru. No-cost EMI available.`;
+  const title = `${treatment.name} Bangalore`;
+  const description = clip(
+    `${treatment.name} in Jayanagar, Bangalore. ${treatment.description} Book at ${SITE_NAME}.`
+  );
 
   return {
     title,
@@ -53,7 +59,7 @@ export async function generateMetadata({
     ],
     alternates: { canonical: `/treatments/${treatment.slug}` },
     openGraph: {
-      title,
+      title: `${title} — ${SITE_NAME}`,
       description,
       url: `${SITE_URL}/treatments/${treatment.slug}`,
       siteName: SITE_NAME,
@@ -90,7 +96,6 @@ export default async function TreatmentDetailPage({
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Treatments", url: "/treatments" },
-    { name: categoryLabels[treatment.category], url: `/treatments?category=${treatment.category}` },
     { name: treatment.name, url: `/treatments/${treatment.slug}` },
   ]);
 
@@ -114,11 +119,11 @@ export default async function TreatmentDetailPage({
 
       <div className="mx-auto max-w-8xl px-5 sm:px-8">
         <nav aria-label="Breadcrumb" className="mb-8 flex items-center space-x-2 text-[13px] uppercase tracking-widest2 text-charcoal/60">
-          <Link href="/" className="hover:text-gold-dark">Home</Link>
+          <Link href="/" title="Crown Celebrity Aesthetic — Home" className="hover:text-gold-dark">Home</Link>
           <span>/</span>
-          <Link href="/treatments" className="hover:text-gold-dark">Treatments</Link>
+          <Link href="/treatments" title="All treatments" className="hover:text-gold-dark">Treatments</Link>
           <span>/</span>
-          <Link href={`/treatments?category=${treatment.category}`} className="hover:text-gold-dark">
+          <Link href={`/treatments?category=${treatment.category}`} title={categoryLabels[treatment.category]} className="hover:text-gold-dark">
             {categoryLabels[treatment.category]}
           </Link>
           <span>/</span>

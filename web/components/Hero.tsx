@@ -213,7 +213,7 @@ export default function Hero() {
                   {beat.eyebrow}
                 </motion.p>
               )}
-              <motion.h1
+              <motion.h2
                 custom={direction}
                 variants={lineVariants}
                 className="font-display text-[32px] font-bold uppercase leading-[1.05] tracking-tight text-ivory drop-shadow-[0_2px_16px_rgba(0,0,0,0.55)] sm:text-[42px] lg:text-[52px]"
@@ -239,7 +239,7 @@ export default function Hero() {
                   progress={framePosition}
                   range={beat.range}
                 />
-              </motion.h1>
+              </motion.h2>
               <motion.p
                 custom={direction}
                 variants={lineVariants}

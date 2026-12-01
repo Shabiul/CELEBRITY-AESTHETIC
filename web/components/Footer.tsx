@@ -54,7 +54,7 @@ export default function Footer() {
           <Logo variant="light" size="large" />
           <p className="mt-4 font-grotesk text-base text-ivory/75 max-w-md">
             Premier consultation-led clinic for advanced hair restoration,
-            clinical skin care, and certified IATAM Academy training.
+            clinical skin care.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <WhatsAppButton variant="light" />
@@ -70,6 +70,7 @@ export default function Footer() {
               <li key={link.href}>
                 <Link
                   href={link.href}
+                  title={`${link.label} — Crown Celebrity Aesthetic`}
                   className="font-grotesk text-base text-ivory/80 hover:text-gold-light"
                 >
                   {link.label}
@@ -91,6 +92,7 @@ export default function Footer() {
             <li>
               <a
                 href={`tel:+${PHONE_DISPLAY}`}
+                title="Call Crown Celebrity Aesthetic"
                 className="flex items-center gap-2.5 hover:text-gold-light"
               >
                 <PhoneIcon />
@@ -100,6 +102,7 @@ export default function Footer() {
             <li>
               <a
                 href={`mailto:${EMAIL}`}
+                title="Email Crown Celebrity Aesthetic"
                 className="flex items-center gap-2.5 break-all hover:text-gold-light"
               >
                 <MailIcon />
@@ -109,6 +112,7 @@ export default function Footer() {
             <li>
               <a
                 href={GOOGLE_MAPS_URL}
+                title="Crown Celebrity Aesthetic on Google Maps"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2.5 hover:text-gold-light"
@@ -128,6 +132,7 @@ export default function Footer() {
           </p>
           <a
             href="https://naazailabs.com"
+            title="Naaz AI Labs — website design and development"
             target="_blank"
             rel="noopener noreferrer"
             className="font-grotesk text-[13px] text-ivory/60 hover:text-gold-light sm:justify-self-center"
@@ -137,12 +142,14 @@ export default function Footer() {
           <div className="flex justify-center gap-6 sm:justify-self-end">
             <Link
               href="/privacy"
+              title="Privacy Policy — Crown Celebrity Aesthetic"
               className="font-grotesk text-[13px] text-ivory/60 hover:text-gold-light"
             >
               Privacy Policy
             </Link>
             <Link
               href="/terms"
+              title="Terms of Use — Crown Celebrity Aesthetic"
               className="font-grotesk text-[13px] text-ivory/60 hover:text-gold-light"
             >
               Terms

@@ -22,6 +22,7 @@ export default function SectionHeading({
   light = false,
   script,
   descriptionClassName,
+  as: Heading = "h2",
 }: {
   kicker?: string;
   title: string;
@@ -32,6 +33,8 @@ export default function SectionHeading({
   script?: string;
   /** Overrides just the description's text color/opacity, independent of `light` (which also affects the kicker/title). */
   descriptionClassName?: string;
+  /** Use "h1" on pages whose only visible title is this heading. */
+  as?: "h1" | "h2";
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const reduceMotion = usePrefersReducedMotion();
@@ -94,7 +97,7 @@ export default function SectionHeading({
           {kicker}
         </p>
       )}
-      <h2
+      <Heading
         className={`font-display text-[32px] font-bold uppercase leading-[1.1] tracking-tight sm:text-[38px] lg:text-[48px] ${
           light ? "text-ivory" : "text-charcoal"
         }`}
@@ -118,7 +121,7 @@ export default function SectionHeading({
             </span>
           )}
         </span>
-      </h2>
+      </Heading>
       {description && (
         <p
           data-heading-description

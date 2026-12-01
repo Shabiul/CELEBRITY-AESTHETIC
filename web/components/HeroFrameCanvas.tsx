@@ -246,6 +246,7 @@ const HeroFrameCanvas = forwardRef<
         <Image
           src={frameSrc(1)}
           alt="Skin and laser pigmentation treatment illustration"
+          title="Skin and laser pigmentation treatment illustration"
           fill
           priority
           sizes="100vw"

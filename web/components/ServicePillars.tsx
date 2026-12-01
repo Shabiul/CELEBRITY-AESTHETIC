@@ -30,7 +30,7 @@ const pillars = [
     category: "pmu" as TreatmentCategory,
     href: "/pmu-services",
     description:
-      "Eyebrow microblading, semi-permanent lip blush, scalp micropigmentation (SMP), and certified IATAM Academy training.",
+      "Eyebrow microblading, semi-permanent lip blush, scalp micropigmentation (SMP).",
   },
 ];
 
@@ -64,11 +64,13 @@ export default function ServicePillars() {
           >
             <Link
               href={pillar.href}
+              title={categoryImages[pillar.category].alt}
               className="group relative block aspect-[2/3] w-full overflow-hidden rounded-md border border-gold/30 transition-transform duration-300 ease-out hover:-translate-y-1"
             >
               <Image
                 src={categoryImages[pillar.category].src}
                 alt={categoryImages[pillar.category].alt}
+                title={categoryImages[pillar.category].alt}
                 fill
                 sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 240px"
                 className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"

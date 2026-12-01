@@ -135,12 +135,6 @@
         "alt": "Scalp micropigmentation follicle replication procedure"
       }
     ],
-    "/academy": [
-      {
-        "src": "/clinic/clinic-consultation-room.jpg",
-        "alt": "IATAM Academy PMU training and certification suite in Bangalore"
-      }
-    ],
     "/contact": [
       {
         "src": "/clinic/clinic-consultation-room.jpg",
@@ -383,8 +377,6 @@
   "authorityTerms": [
     "US FDA Approved",
     "FDA Approved",
-    "IATAM",
-    "International Academy of Trichology & Aesthetic Medicine",
     "Certified Trichologist",
     "Licensed Cosmetologist",
     "Autologous",

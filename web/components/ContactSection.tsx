@@ -37,6 +37,7 @@ export default function ContactSection() {
                 </p>
                 <a
                   href={item.href}
+                  title={`${item.label} — Crown Celebrity Aesthetic`}
                   className="mt-1 block font-grotesk text-sm text-charcoal/75 hover:text-gold-dark"
                 >
                   {item.value}

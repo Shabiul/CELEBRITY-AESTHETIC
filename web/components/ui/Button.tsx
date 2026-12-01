@@ -32,6 +32,7 @@ export function ButtonLink({
   return (
     <Link
       href={href}
+      title={typeof children === "string" ? children.replace(/\s*→$/, "") : undefined}
       className={`${base} ${variants[variant]} ${className}`}
       {...rest}
     >

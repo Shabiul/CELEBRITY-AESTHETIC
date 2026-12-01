@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms",
-  description: "Terms of use for Crown Celebrity Aesthetic.",
-  alternates: { canonical: "/terms" },
-};
+  title: "Terms of Use",
+  description:
+    "Terms of use for the Crown Celebrity Aesthetic website, appointment booking and consultation services in Jayanagar, Bengaluru.",
+  alternates: { canonical: "/terms" },};
 
 export default function TermsPage() {
   return (

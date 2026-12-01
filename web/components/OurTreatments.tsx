@@ -35,6 +35,7 @@ export default function OurTreatments() {
           />
           <Link
             href="/treatments"
+            title="View all treatments"
             className="mb-1 hidden shrink-0 font-grotesk text-[13px] uppercase tracking-widest2 text-charcoal/70 hover:text-gold-dark sm:block"
           >
             View All Treatments →
@@ -60,6 +61,7 @@ export default function OurTreatments() {
 
         <Link
           href="/treatments"
+          title="View all treatments"
           className="mt-8 inline-block font-grotesk text-[13px] uppercase tracking-widest2 text-charcoal/70 hover:text-gold-dark sm:hidden"
         >
           View All Treatments →

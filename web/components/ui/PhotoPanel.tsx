@@ -37,6 +37,7 @@ export default function PhotoPanel({
       <Image
         src={src}
         alt={alt}
+        title={alt}
         fill
         sizes={sizes}
         priority={priority}

@@ -23,6 +23,7 @@ export default function WhatsAppButton({
   return (
     <a
       href={buildWhatsAppLink(message)}
+      title="Chat with Crown Celebrity Aesthetic on WhatsApp"
       target="_blank"
       rel="noopener noreferrer"
       className={`inline-flex items-center justify-center gap-2 rounded-md px-7 py-3.5 font-grotesk text-[13px] font-semibold uppercase tracking-widest2 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md active:translate-y-0 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold ${styles} ${className}`}

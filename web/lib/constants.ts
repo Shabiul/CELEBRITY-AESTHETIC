@@ -1,5 +1,5 @@
 export const SITE_NAME = "Crown Celebrity Aesthetic";
-export const SITE_TAGLINE = "Hair & Skin Clinic · PMU Services · IATAM Academy";
+export const SITE_TAGLINE = "Hair & Skin Clinic · PMU Services";
 export const SITE_URL = "https://www.crowncelebrity.com";
 
 export const PHONE_DISPLAY = "9591047171";
@@ -30,7 +30,6 @@ export const FOOTER_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Treatments", href: "/treatments" },
-  { label: "Academy", href: "/academy" },
   { label: "Results", href: "/results" },
   { label: "Contact", href: "/contact" },
 ];

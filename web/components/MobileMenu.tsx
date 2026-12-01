@@ -11,7 +11,6 @@ import { NAV_LINKS, PHONE_DISPLAY, buildWhatsAppLink } from "@/lib/constants";
 const MOBILE_NAV_LINKS = [
   ...NAV_LINKS,
   { label: "Results", href: "/results" },
-  { label: "Academy", href: "/academy" },
 ];
 
 export default function MobileMenu({
@@ -88,6 +87,7 @@ export default function MobileMenu({
                     <div className="flex items-center justify-between py-2.5">
                       <Link
                         href={link.href}
+                        title={link.label}
                         onClick={onClose}
                         className="font-grotesk text-lg font-medium uppercase tracking-wide text-ivory transition-colors hover:text-gold-light"
                       >
@@ -115,6 +115,7 @@ export default function MobileMenu({
                       <div className="my-2 flex flex-col divide-y divide-gold/20 rounded-xl border border-gold/30 bg-charcoal-light/90 font-grotesk text-sm shadow-inner">
                         <Link
                           href="/treatments?category=hair"
+                          title="Hair care treatments"
                           onClick={onClose}
                           className="flex items-center justify-between px-4 py-3 font-semibold uppercase tracking-wider text-ivory transition-colors hover:text-gold-light"
                         >
@@ -123,6 +124,7 @@ export default function MobileMenu({
                         </Link>
                         <Link
                           href="/treatments?category=skin"
+                          title="Skin care and injectable treatments"
                           onClick={onClose}
                           className="flex items-center justify-between px-4 py-3 font-semibold uppercase tracking-wider text-ivory transition-colors hover:text-gold-light"
                         >
@@ -131,6 +133,7 @@ export default function MobileMenu({
                         </Link>
                         <Link
                           href="/pmu-services"
+                          title="Permanent makeup (PMU) services"
                           onClick={onClose}
                           className="flex items-center justify-between px-4 py-3 font-semibold uppercase tracking-wider text-ivory transition-colors hover:text-gold-light"
                         >
@@ -147,6 +150,7 @@ export default function MobileMenu({
                 <li key={link.href}>
                   <Link
                     href={link.href}
+                    title={link.label}
                     onClick={onClose}
                     className="block py-3 font-grotesk text-lg font-medium uppercase tracking-wide text-ivory transition-colors hover:text-gold-light"
                   >
@@ -161,6 +165,7 @@ export default function MobileMenu({
           <div className="mt-6 flex flex-col gap-2.5 border-t border-gold/25 pt-4">
             <Link
               href="/contact"
+              title="Book a consultation at Crown Celebrity Aesthetic"
               onClick={onClose}
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-gold px-6 py-3.5 font-grotesk text-xs font-bold uppercase tracking-widest2 text-charcoal shadow-[0_4px_16px_rgba(175,203,216,0.3)] transition-transform active:scale-[0.98]"
             >
@@ -169,12 +174,14 @@ export default function MobileMenu({
             <div className="grid grid-cols-2 gap-2 text-center font-grotesk text-xs uppercase tracking-wider">
               <a
                 href={`tel:+${PHONE_DISPLAY}`}
+                title="Call Crown Celebrity Aesthetic"
                 className="flex items-center justify-center gap-1.5 rounded-lg border border-gold/30 bg-charcoal-light py-2.5 text-ivory transition-colors hover:border-gold hover:text-gold-light"
               >
                 <span>📞</span> Call Clinic
               </a>
               <a
                 href={buildWhatsAppLink()}
+                title="Chat with Crown Celebrity Aesthetic on WhatsApp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-1.5 rounded-lg border border-gold/30 bg-charcoal-light py-2.5 text-ivory transition-colors hover:border-gold hover:text-gold-light"

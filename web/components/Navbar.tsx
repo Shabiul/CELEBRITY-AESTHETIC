@@ -82,6 +82,7 @@ export default function Navbar() {
                 <li key={link.href} className="group relative">
                   <Link
                     href={link.href}
+                    title={link.label}
                     aria-current={active ? "page" : undefined}
                     className={`inline-flex items-center gap-1.5 ${linkClassName}`}
                   >
@@ -104,6 +105,7 @@ export default function Navbar() {
                         <li>
                           <Link
                             href="/treatments?category=hair"
+                            title="Hair care treatments"
                             className="block px-5 py-3 font-display text-sm font-bold uppercase tracking-wider text-charcoal transition-colors hover:text-gold-dark"
                           >
                             Hair Care
@@ -112,6 +114,7 @@ export default function Navbar() {
                         <li>
                           <Link
                             href="/treatments?category=skin"
+                            title="Skin care treatments"
                             className="block px-5 py-3 font-display text-sm font-bold uppercase tracking-wider text-charcoal transition-colors hover:text-gold-dark"
                           >
                             Skin Care
@@ -120,6 +123,7 @@ export default function Navbar() {
                         <li>
                           <Link
                             href="/pmu-services"
+                            title="Permanent makeup (PMU) services"
                             className="block px-5 py-3 font-display text-sm font-bold uppercase tracking-wider text-charcoal transition-colors hover:text-gold-dark"
                           >
                             PMU
@@ -136,6 +140,7 @@ export default function Navbar() {
               <li key={link.href}>
                 <Link
                   href={link.href}
+                  title={link.label}
                   aria-current={active ? "page" : undefined}
                   className={linkClassName}
                 >
@@ -150,6 +155,7 @@ export default function Navbar() {
         <div className="hidden lg:block">
           <Link
             href="/contact"
+            title="Book a consultation at Crown Celebrity Aesthetic"
             className="inline-flex items-center justify-center gap-2 rounded-md bg-ivory px-6 py-3 font-grotesk text-[13px] font-semibold uppercase tracking-widest2 text-charcoal transition-colors hover:bg-ivory-100"
           >
             Book Consultation →

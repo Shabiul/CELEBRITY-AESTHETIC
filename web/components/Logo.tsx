@@ -8,7 +8,7 @@ import { useState } from "react";
  * <Logo />
  * --------
  * Real artwork lives at `public/logo.jpg` — a circular gold badge with
- * "Crown Celebrity Aesthetic / Hair & Skin Clinic / PMU Services & Academy".
+ * "Crown Celebrity Aesthetic / Hair & Skin Clinic / PMU Services".
  * Sized generously (h-14/h-16/h-20, up to h-28 in footer) so the outer circular
  * lettering and central crown emblem are crystal clear and prominent.
  */
@@ -54,13 +54,15 @@ export default function Logo({
     <Link
       href="/"
       aria-label="Crown Celebrity Aesthetic — Home"
+      title="Crown Celebrity Aesthetic — Home"
       className={`group inline-flex items-center gap-2.5 sm:gap-3.5 transition-transform duration-200 hover:opacity-95 ${className}`}
     >
       {!imgFailed ? (
         <div className="relative shrink-0">
           <Image
             src="/logo.jpg"
-            alt="Crown Celebrity Aesthetic — Hair & Skin Clinic, PMU Services & Academy"
+            alt="Crown Celebrity Aesthetic — Hair & Skin Clinic, PMU Services"
+            title="Crown Celebrity Aesthetic — Hair & Skin Clinic, PMU Services"
             width={1024}
             height={1024}
             priority
@@ -109,7 +111,7 @@ export default function Logo({
           <span
             className={`block text-[9px] font-medium tracking-widest uppercase ${subColor}`}
           >
-            Hair, PMU &amp; Skin Clinic · IATAM Academy
+            Hair, PMU &amp; Skin Clinic
           </span>
         </span>
       )}

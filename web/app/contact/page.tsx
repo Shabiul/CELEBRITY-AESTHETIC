@@ -18,9 +18,9 @@ import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { getMedicalClinicSchema, getBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Contact & Appointment Booking — Hair & Skin Clinic Bangalore",
+  title: "Book an Appointment — Jayanagar, Bangalore",
   description:
-    "Book a clinical consultation at Crown Celebrity Aesthetic in Jayanagar 9th Block, Bengaluru. Contact us via WhatsApp or appointment form. 0% EMI available.",
+    "Book a consultation at Crown Celebrity Aesthetic, Jayanagar 9th Block, Bengaluru. Call, WhatsApp or use the appointment form. 0% EMI available.",
   keywords: [
     "Book appointment Crown Celebrity Aesthetic",
     "clinic contact Jayanagar Bangalore",

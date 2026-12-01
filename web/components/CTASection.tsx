@@ -76,8 +76,8 @@ export default function CTASection() {
       <div ref={bgRef} className="absolute inset-0 h-full w-full">
         <Image
           src={interiorImage.src}
-          alt=""
-          aria-hidden="true"
+          alt={interiorImage.alt}
+          title={interiorImage.alt}
           fill
           sizes="100vw"
           className="object-cover"

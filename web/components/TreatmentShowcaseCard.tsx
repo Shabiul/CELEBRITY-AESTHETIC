@@ -53,6 +53,7 @@ export default function TreatmentShowcaseCard({ treatment }: { treatment: Treatm
           </ButtonLink>
           <Link
             href={`/treatments/${treatment.slug}`}
+            title={`${treatment.name} in Bangalore`}
             className="text-center font-grotesk text-[12px] font-semibold uppercase tracking-widest2 text-charcoal/60 hover:text-gold-dark"
           >
             Learn More →

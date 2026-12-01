@@ -10,9 +10,9 @@ import CTASection from "@/components/CTASection";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: `${SITE_NAME} — Hair & Skin Clinic, PMU Studio & IATAM Academy Bangalore`,
+  title: { absolute: `${SITE_NAME} | Hair, Skin & PMU Clinic Bangalore` },
   description:
-    "Crown Celebrity Aesthetic in Jayanagar 9th Block, Bengaluru offers specialized autologous GFC & PRP hair restoration, US FDA approved laser treatments, medi-facials, and PMU training. Zero-cost EMI available.",
+    "Hair restoration (GFC, PRP), US FDA approved laser, medi-facials, and PMU in Jayanagar 9th Block, Bengaluru. Zero-cost EMI available.",
   keywords: [
     "Crown Celebrity Aesthetic",
     "hair clinic Bangalore",
@@ -21,7 +21,6 @@ export const metadata: Metadata = {
     "PRP treatment Jayanagar 9th block",
     "laser hair removal Bangalore",
     "PMU microblading Bangalore",
-    "IATAM Academy Bangalore",
     "hair transplant clinic Bangalore",
     "No cost EMI aesthetic clinic Bangalore",
   ],
@@ -29,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${SITE_NAME} — Premier Aesthetic Clinic in Bengaluru`,
     description:
-      "Consultation-led hair restoration, US FDA approved skin therapies, PMU, and IATAM Academy in Jayanagar 9th Block, Bengaluru.",
+      "Consultation-led hair restoration, US FDA approved skin therapies, and PMU in Jayanagar 9th Block, Bengaluru.",
     url: SITE_URL,
     siteName: SITE_NAME,
     locale: "en_IN",
@@ -55,7 +54,7 @@ export default function HomePage() {
   return (
     <>
       <h1 className="sr-only">
-        Crown Celebrity Aesthetic — Hair &amp; Skin Clinic, PMU Studio &amp; IATAM Academy in Jayanagar, Bengaluru
+        Crown Celebrity Aesthetic — Hair &amp; Skin Clinic, PMU Studio in Jayanagar, Bengaluru
       </h1>
       <div className="sr-only">
         Crown Celebrity Aesthetic is a premier clinic located in Jayanagar 9th Block, Bengaluru (Karnataka 560056) providing autologous GFC &amp; PRP hair therapies, US FDA approved laser treatments, medi-facials, and PMU with 0% interest EMI options. With over 1,500+ successful transformations, our certified trichologists deliver 45-minute customized sessions with 95%+ follicle preservation. Book a consultation or contact our clinic on WhatsApp at +91 95910 47171.

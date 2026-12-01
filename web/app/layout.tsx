@@ -19,11 +19,11 @@ import { treatments } from "@/lib/treatments";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — Hair & Skin Clinic, PMU & IATAM Academy Bangalore`,
+    default: `${SITE_NAME} | Hair, Skin & PMU Clinic Bangalore`,
     template: `%s — ${SITE_NAME}`,
   },
   description:
-    "Crown Celebrity Aesthetic is a premier clinic in Jayanagar 9th Block, Bengaluru specializing in autologous GFC & PRP hair therapy, US FDA approved laser treatments, clinical facials, PMU, and IATAM Academy certifications.",
+    "Hair restoration (GFC, PRP), US FDA approved laser, clinical facials, and PMU in Jayanagar 9th Block, Bengaluru. Zero-cost EMI available.",
   keywords: [
     "Crown Celebrity Aesthetic",
     "hair clinic Bangalore",
@@ -37,7 +37,6 @@ export const metadata: Metadata = {
     "permanent makeup Bangalore",
     "lip tinting Bangalore",
     "microblading Jayanagar",
-    "IATAM Academy",
     "dermatologist Jayanagar 9th Block",
     "trichologist Bangalore",
     "No Cost EMI aesthetic treatments",
@@ -70,8 +69,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${SITE_NAME} — Premier Hair & Skin Clinic in Bengaluru`,
     description:
-      "Consultation-led hair restoration, US FDA approved clinical skin treatments, PMU, and IATAM Academy training in Jayanagar 9th Block, Bangalore.",
-    url: SITE_URL,
+      "Consultation-led hair restoration, US FDA approved clinical skin treatments, and PMU in Jayanagar 9th Block, Bangalore.",
     siteName: SITE_NAME,
     locale: "en_IN",
     type: "website",
@@ -125,6 +123,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-ivory font-grotesk text-charcoal">
         <a
           href="#main-content"
+          title="Skip to main content"
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-charcoal focus:px-4 focus:py-2 focus:text-ivory"
         >
           Skip to content
@@ -142,12 +141,12 @@ export default function RootLayout({
         {/* Noscript Pre-rendered Crawler & Accessibility Fallback for AI Search Bots */}
         <noscript>
           <div style={{ padding: "30px", background: "#f8f6f0", color: "#1a1a1a", borderTop: "2px solid #c9a86a" }}>
-            <h2>Crown Celebrity Aesthetic — Hair & Skin Clinic, PMU Services & IATAM Academy</h2>
+            <h2>Crown Celebrity Aesthetic — Hair & Skin Clinic & PMU Services</h2>
             <p>
               Crown Celebrity Aesthetic is a premier consultation-led aesthetic clinic located in Jayanagar 9th Block, Bengaluru, Karnataka 560056.
               Led by Cosmetologist & Trichologist Naziya Baig and Managing Director Reehal Baig, the clinic specializes in autologous GFC therapy,
               PRP hair treatments, precision hair transplantation, US FDA approved triple-wavelength laser hair removal, MNRF scar revision,
-              HydraFacial medi-facials, and semi-permanent makeup (PMU) alongside professional certifications at the IATAM Academy.
+              HydraFacial medi-facials, and semi-permanent makeup (PMU).
             </p>
             <p>
               <strong>Clinic Address:</strong> {CLINIC_ADDRESS}<br />
@@ -159,7 +158,7 @@ export default function RootLayout({
             <ul>
               {treatments.map((t) => (
                 <li key={t.slug} style={{ marginBottom: "8px" }}>
-                  <a href={`/treatments/${t.slug}`}><strong>{t.name}</strong></a>: {t.description}
+                  <a href={`/treatments/${t.slug}`} title={`${t.name} in Bangalore`}><strong>{t.name}</strong></a>: {t.description}
                 </li>
               ))}
             </ul>

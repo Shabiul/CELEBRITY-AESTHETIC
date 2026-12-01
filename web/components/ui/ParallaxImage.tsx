@@ -83,7 +83,7 @@ export default function ParallaxImage({
       className={`relative ${aspect} w-full overflow-hidden rounded-md border border-gold/30 ${className}`}
     >
       <div ref={innerRef} className="absolute inset-0 h-full w-full">
-        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover" />
+        <Image src={src} alt={alt} title={alt} fill sizes={sizes} priority={priority} className="object-cover" />
       </div>
     </div>
   );

@@ -6,9 +6,9 @@ import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { getBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Clinical Results & Patient Transformations — Hair, Skin & PMU Bangalore",
+  title: "Clinical Results & Transformations",
   description:
-    "View documented clinical transformation results across autologous GFC hair restoration, acne scar revision, laser treatments, and PMU at Crown Celebrity Aesthetic in Jayanagar, Bengaluru.",
+    "Clinical results across GFC hair restoration, acne scar revision, laser treatments and PMU at Crown Celebrity Aesthetic, Jayanagar, Bengaluru.",
   keywords: [
     "hair restoration results Bangalore",
     "GFC before and after Bangalore",

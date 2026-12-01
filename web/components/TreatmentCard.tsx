@@ -41,6 +41,7 @@ export default function TreatmentCard({
         </p>
         <Link
           href={`/treatments/${treatment.slug}`}
+          title={`${treatment.name} in Bangalore`}
           className="mt-4 inline-flex items-center gap-1.5 font-grotesk text-[13px] font-semibold uppercase tracking-widest2 text-charcoal transition-[gap,color] group-hover:gap-2.5 group-hover:text-gold-dark"
         >
           View Treatment <span aria-hidden="true">→</span>

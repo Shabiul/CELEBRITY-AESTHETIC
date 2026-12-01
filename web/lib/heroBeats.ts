@@ -59,7 +59,7 @@ export const HERO_BEATS: HeroBeat[] = [
   },
   {
     range: [28, 30],
-    eyebrow: "Crown Celebrity Aesthetic · Hair & Skin Clinic · IATAM Academy",
+    eyebrow: "Crown Celebrity Aesthetic · Hair & Skin Clinic",
     headline: ["Your skin.", "Your confidence."],
     body: "Personalised care for skin, hair and permanent makeup — all under one roof.",
     ctas: true,

@@ -9,7 +9,7 @@ const trustItems = [
   "95%+ Follicle Preservation Rate",
   "0% Interest Zero-Cost EMI Available",
   "Jayanagar 9th Block, Bengaluru",
-  "Certified Trichologists & IATAM Academy",
+  "Certified Trichologists",
   "Open 7 Days a Week · 10 AM – 8 PM",
 ];
 

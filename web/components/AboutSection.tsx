@@ -34,7 +34,7 @@ export default function AboutSection() {
               With over 1,500+ documented clinical transformations, our certified trichologists and licensed cosmetologists deliver 45-minute customized sessions with 95%+ follicle preservation, strict sterile surgical-grade operatory hygiene, and ongoing diagnostic tracking.
             </p>
             <p className="mt-4 max-w-lg font-grotesk text-[17px] leading-relaxed text-charcoal/75">
-              Alongside patient therapies, our IATAM Academy shares micro-pigmentation artistry and sterile techniques with the next generation of PMU professionals across India.
+              Our team brings micro-pigmentation artistry and sterile clinical technique to every treatment.
             </p>
 
             <div className="mt-8 divider-gold max-w-xs" />

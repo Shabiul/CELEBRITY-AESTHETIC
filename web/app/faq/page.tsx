@@ -6,9 +6,9 @@ import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { getFAQSchema, getBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions — Hair, Skin & PMU Clinic Bangalore",
+  title: "Hair, Skin & PMU FAQs",
   description:
-    "Find answers to common questions about hair restoration, GFC vs PRP, US FDA laser hair removal, zero-cost EMI financing, and appointment booking at Crown Celebrity Aesthetic in Jayanagar, Bengaluru.",
+    "Answers on GFC vs PRP, hair restoration, US FDA laser hair removal, zero-cost EMI and booking at Crown Celebrity Aesthetic, Jayanagar, Bengaluru.",
   keywords: [
     "FAQ Crown Celebrity Aesthetic",
     "GFC vs PRP Bangalore",
@@ -53,7 +53,7 @@ export default function FAQPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <FAQAccordion />
+      <FAQAccordion pageHeading />
       <CTASection />
     </div>
   );

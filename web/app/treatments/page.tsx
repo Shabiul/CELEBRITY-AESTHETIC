@@ -7,9 +7,9 @@ import { getBreadcrumbSchema } from "@/lib/schema";
 import { treatments } from "@/lib/treatments";
 
 export const metadata: Metadata = {
-  title: "Clinical Treatments Catalog — Hair, Skin, Aesthetics & PMU",
+  title: "Hair, Skin & PMU Treatments Bangalore",
   description:
-    "Explore 36+ clinical treatments across hair restoration, FUE hair transplant, acne scar revision, US FDA laser hair removal, medi-facials and PMU in Jayanagar, Bangalore.",
+    "36+ clinical treatments in Jayanagar, Bangalore: hair restoration, FUE transplant, acne scar revision, US FDA laser hair removal, medi-facials and PMU.",
   keywords: [
     "aesthetic treatments Bangalore",
     "hair restoration Bangalore",
@@ -83,6 +83,7 @@ export default function TreatmentsPage() {
         />
         <div className="mx-auto max-w-8xl px-5 py-16 sm:px-8 sm:py-24">
           <SectionHeading
+            as="h1"
             kicker="Treatments Directory"
             title="Explore every treatment we offer"
             description="Personalized, consultation-led aesthetic care in Jayanagar 9th Block, Bangalore. Filter by specialty to explore protocols, recovery details, and direct booking options."

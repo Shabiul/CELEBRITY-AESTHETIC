@@ -12,6 +12,7 @@ import {
   SOCIAL_LINKS,
 } from "./constants";
 import type { Treatment } from "./treatments";
+import { getTreatmentImage } from "./images";
 
 /**
  * Structured Data (JSON-LD) Generator
@@ -32,10 +33,15 @@ export function getMedicalClinicSchema() {
       "The Celebrity Aesthetics",
       "Celebrity Aesthetic Clinic Bangalore",
       "Crown Celebrity Aesthetic Clinic",
-      "IATAM Aesthetic Clinic",
     ],
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.jpg`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/logo.jpg`,
+      width: 1024,
+      height: 1024,
+      caption: `${SITE_NAME} logo`,
+    },
     image: [
       `${SITE_URL}/clinic/clinic-about-treatment-room.jpg`,
       `${SITE_URL}/clinic/clinic-procedure-suite.jpg`,
@@ -43,7 +49,7 @@ export function getMedicalClinicSchema() {
       `${SITE_URL}/clinic/clinic-treatment-room-2.jpg`,
     ],
     description:
-      "Crown Celebrity Aesthetic is a premier consultation-led hair restoration, trichology, clinical skin, and permanent makeup (PMU) clinic in Jayanagar 9th Block, Bengaluru. Powered by US FDA-approved technology and home to the IATAM Academy.",
+      "Crown Celebrity Aesthetic is a premier consultation-led hair restoration, trichology, clinical skin, and permanent makeup (PMU) clinic in Jayanagar 9th Block, Bengaluru. Powered by US FDA-approved technology.",
     telephone: `+${PHONE_INTL}`,
     email: EMAIL,
     priceRange: "₹₹ - ₹₹₹",
@@ -164,14 +170,6 @@ export function getWebSiteSchema() {
     publisher: {
       "@id": `${SITE_URL}/#clinic`,
     },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${SITE_URL}/treatments?search={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
   };
 }
 
@@ -203,20 +201,9 @@ export function getMedicalProcedureSchema(treatment: Treatment) {
     preparation: treatment.detail.whatToExpect,
     followup: treatment.detail.aftercare,
     url: `${SITE_URL}/treatments/${treatment.slug}`,
-    image: `${SITE_URL}/treatments/${treatment.slug}.jpg`,
+    image: `${SITE_URL}${getTreatmentImage(treatment).src}`,
     provider: {
       "@id": `${SITE_URL}/#clinic`,
-    },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "INR",
-      price: treatment.detail.pricing ? "Contact For Pricing" : "Consultation Required",
-      availability: "https://schema.org/InStock",
-      url: `${SITE_URL}/contact?treatment=${encodeURIComponent(treatment.name)}`,
-      seller: {
-        "@id": `${SITE_URL}/#clinic`,
-      },
-      description: "Includes professional dermatological/trichological consultation. No-Cost EMI options available.",
     },
     relevantSpecialty:
       treatment.category === "hair" ? "Trichology" : "Dermatology",
@@ -251,50 +238,3 @@ export function getBreadcrumbSchema(items: { name: string; url: string }[]) {
   };
 }
 
-export function getEducationalAcademySchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "@id": `${SITE_URL}/academy/#organization`,
-    name: "IATAM Academy — International Academy of Trichology & Aesthetic Medicine",
-    alternateName: "Crown Celebrity Aesthetic Academy",
-    url: `${SITE_URL}/academy`,
-    description:
-      "Premier aesthetic training institute in Bengaluru offering certified hands-on clinical courses in Permanent Makeup (PMU), Eyebrow Microblading, Lip Tinting, Scalp Micropigmentation (SMP), and clinical aesthetics.",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress:
-        "1225, 26th Main Rd, Putlanpalya, Jayanagar 9th Block",
-      addressLocality: "Bengaluru",
-      addressRegion: "Karnataka",
-      postalCode: "560056",
-      addressCountry: "IN",
-    },
-    telephone: `+${PHONE_INTL}`,
-    email: EMAIL,
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "Aesthetic Medicine & PMU Certification Programs",
-      itemListElement: [
-        {
-          "@type": "Course",
-          name: "Comprehensive Permanent Makeup (PMU) Masterclass",
-          description:
-            "Intensive hands-on professional certification covering microblading, ombré powder brows, lip blushing, and tool calibration on live clinical models.",
-          provider: {
-            "@id": `${SITE_URL}/academy/#organization`,
-          },
-        },
-        {
-          "@type": "Course",
-          name: "Scalp Micropigmentation (SMP) Clinical Certification",
-          description:
-            "Clinical follicle replication training for male and female pattern baldness, scar camouflage, and density restoration.",
-          provider: {
-            "@id": `${SITE_URL}/academy/#organization`,
-          },
-        },
-      ],
-    },
-  };
-}

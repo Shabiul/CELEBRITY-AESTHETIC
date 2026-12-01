@@ -17,16 +17,15 @@ import { getBreadcrumbSchema } from "@/lib/schema";
 const advancedTechImage = getTreatmentImage(getTreatmentBySlug("mnrf")!);
 
 export const metadata: Metadata = {
-  title: "About Our Practice — Hair & Skin Clinic Bangalore",
+  title: "About Our Hair & Skin Clinic",
   description:
-    "Learn about Crown Celebrity Aesthetic in Jayanagar 9th Block, Bengaluru. Led by Cosmetologist & Trichologist Naziya Baig and MD Reehal Baig with US FDA approved clinical care.",
+    "Meet Crown Celebrity Aesthetic in Jayanagar, Bengaluru — led by trichologist Naziya Baig and MD Reehal Baig, with US FDA approved clinical care.",
   keywords: [
     "About Crown Celebrity Aesthetic",
     "Naziya Baig Trichologist",
     "Reehal Baig Managing Director",
     "hair clinic Jayanagar 9th Block",
     "skin clinic Bangalore",
-    "IATAM Academy Bangalore",
   ],
   alternates: { canonical: "/about" },
   openGraph: {
@@ -126,7 +125,7 @@ export default function AboutPage() {
         name: "Reehal Baig",
         jobTitle: "Managing Director",
         worksFor: { "@id": `${SITE_URL}/#clinic` },
-        description: "Managing Director overseeing patient experience, clinical safety operations, and IATAM Academy programs.",
+        description: "Managing Director overseeing patient experience, clinical safety operations and clinical operations.",
       },
     ],
   };
@@ -360,6 +359,7 @@ export default function AboutPage() {
                 <Image
                   src={image.src}
                   alt={image.alt}
+                  title={image.alt}
                   width={image.width}
                   height={image.height}
                   sizes="(min-width: 640px) 320px, 45vw"

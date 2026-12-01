@@ -43,9 +43,6 @@ const pageImages = {
     { src: "/treatments/lip-tinting.jpg", alt: "Semi-permanent lip blush and tinting treatment" },
     { src: "/treatments/smp-hair.jpg", alt: "Scalp micropigmentation follicle replication procedure" }
   ],
-  "/academy": [
-    { src: "/clinic/clinic-consultation-room.jpg", alt: "IATAM Academy PMU training and certification suite in Bangalore" }
-  ],
   "/contact": [
     { src: "/clinic/clinic-consultation-room.jpg", alt: "Crown Celebrity Aesthetic clinic reception and consultation desk" },
     { src: "/clinic/clinic-corridor.jpg", alt: "Crown Celebrity Aesthetic clinic entrance at 26th Main Rd Jayanagar" }
@@ -81,8 +78,6 @@ const config = {
   authorityTerms: [
     "US FDA Approved",
     "FDA Approved",
-    "IATAM",
-    "International Academy of Trichology & Aesthetic Medicine",
     "Certified Trichologist",
     "Licensed Cosmetologist",
     "Autologous",

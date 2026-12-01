@@ -48,11 +48,13 @@ export default function SignatureExperience() {
               <DirectionalCard key={treatment.slug} index={i} delay={(i % 3) * 0.1}>
                 <Link
                   href={`/treatments/${treatment.slug}`}
+                  title={`${treatment.name} in Bangalore`}
                   className="group relative block aspect-[4/5] w-full overflow-hidden rounded-md border border-gold/30 transition-transform duration-300 ease-out hover:-translate-y-1"
                 >
                   <Image
                     src={image.src}
                     alt={image.alt}
+                    title={image.alt}
                     fill
                     sizes="(min-width: 1024px) 30vw, 45vw"
                     className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.06]"

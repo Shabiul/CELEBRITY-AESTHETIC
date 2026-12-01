@@ -39,9 +39,4 @@ export const defaultFaqs: FAQItem[] = [
     answer:
       "Yes, our hair restoration, dermatological medi-facials, chemical peels, and laser treatments are tailored for both male and female patients based on personalized diagnostic evaluation.",
   },
-  {
-    question: "What certifications are provided by the IATAM Academy?",
-    answer:
-      "The International Academy of Trichology & Aesthetic Medicine (IATAM) Academy provides recognized practical clinical certifications in Permanent Makeup (PMU), Eyebrow Microblading, Lip Tinting, and Scalp Micropigmentation (SMP).",
-  },
 ];

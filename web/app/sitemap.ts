@@ -1,79 +1,44 @@
 import type { MetadataRoute } from "next";
 import { treatments } from "@/lib/treatments";
 import { SITE_URL } from "@/lib/constants";
+import {
+  categoryImages,
+  clinicSpaceImages,
+  getTreatmentImage,
+  interiorImage,
+  teamPhotos,
+} from "@/lib/images";
+
+// ponytail: bump on each content release; Google ignores a lastmod that changes on every build.
+const LAST_MODIFIED = new Date("2026-10-07");
+
+// Only self-hosted images belong in our image sitemap.
+const imgs = (...items: { src: string }[]) =>
+  items.filter((i) => i.src.startsWith("/")).map((i) => `${SITE_URL}${i.src}`);
+
+const pages: { path: string; images?: string[] }[] = [
+  {
+    path: "",
+    images: imgs(interiorImage, ...Object.values(categoryImages)),
+  },
+  { path: "/about", images: imgs(...clinicSpaceImages, ...teamPhotos) },
+  { path: "/treatments", images: imgs(...Object.values(categoryImages)) },
+  { path: "/pmu-services", images: imgs(categoryImages.pmu) },
+  { path: "/results", images: imgs(clinicSpaceImages[2]) },
+  { path: "/faq" },
+  { path: "/contact", images: imgs(interiorImage) },
+  { path: "/privacy" },
+  { path: "/terms" },
+  ...treatments.map((t) => ({
+    path: `/treatments/${t.slug}`,
+    images: imgs(getTreatmentImage(t)),
+  })),
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-
-  const staticRoutes: MetadataRoute.Sitemap = [
-    {
-      url: SITE_URL,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${SITE_URL}/about`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/treatments`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/pmu-services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${SITE_URL}/academy`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${SITE_URL}/results`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/faq`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/contact`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/privacy`,
-      lastModified: now,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${SITE_URL}/terms`,
-      lastModified: now,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-  ];
-
-  const treatmentRoutes: MetadataRoute.Sitemap = treatments.map((t) => ({
-    url: `${SITE_URL}/treatments/${t.slug}`,
-    lastModified: now,
-    changeFrequency: "weekly",
-    priority: t.featured ? 0.85 : 0.75,
+  return pages.map(({ path, images }) => ({
+    url: `${SITE_URL}${path || "/"}`,
+    lastModified: LAST_MODIFIED,
+    ...(images && { images }),
   }));
-
-  return [...staticRoutes, ...treatmentRoutes];
 }

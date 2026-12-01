@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy for Crown Celebrity Aesthetic.",
-  alternates: { canonical: "/privacy" },
-};
+  description:
+    "How Crown Celebrity Aesthetic, Jayanagar, Bengaluru collects, uses and protects the personal and health information you share with us.",
+  alternates: { canonical: "/privacy" },};
 
 export default function PrivacyPage() {
   return (

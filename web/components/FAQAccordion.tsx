@@ -11,9 +11,12 @@ export type { FAQItem };
 export default function FAQAccordion({
   items = defaultFaqs,
   showDisclaimer = true,
+  pageHeading = false,
 }: {
   items?: FAQItem[];
   showDisclaimer?: boolean;
+  /** True on /faq, where this heading is the page's h1. */
+  pageHeading?: boolean;
 }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const baseId = useId();
@@ -26,7 +29,7 @@ export default function FAQAccordion({
       className="scroll-mt-28 py-20 sm:py-28"
     >
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
-        <SectionHeading kicker="FAQ" title="Common questions" align="center" />
+        <SectionHeading as={pageHeading ? "h1" : "h2"} kicker="FAQ" title="Common questions" align="center" />
 
         <div className="mt-12 divide-y divide-gold/20 border-y border-gold/20">
           {items.map((item, i) => {

@@ -65,6 +65,7 @@ export default function GoogleReviews() {
         <Reveal className="mt-10 text-center">
           <a
             href={googleSearchUrl}
+            title="Read Crown Celebrity Aesthetic reviews on Google"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 rounded-md border border-charcoal/70 px-7 py-3.5 font-grotesk text-[13px] font-semibold uppercase tracking-widest2 text-charcoal transition-colors hover:border-gold hover:text-gold-dark"

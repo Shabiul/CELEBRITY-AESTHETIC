@@ -54,11 +54,12 @@ function BeforeAfterSlider({
       }}
       className="relative aspect-[4/3] w-full cursor-ew-resize touch-none select-none"
     >
-      <Image src={afterSrc} alt={afterAlt} fill sizes="(min-width: 1024px) 33vw, 90vw" className="object-cover" />
+      <Image src={afterSrc} alt={afterAlt} title={afterAlt} fill sizes="(min-width: 1024px) 33vw, 90vw" className="object-cover" />
       <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
         <Image
           src={beforeSrc}
           alt={beforeAlt}
+          title={beforeAlt}
           fill
           sizes="(min-width: 1024px) 33vw, 90vw"
           className="object-cover grayscale"

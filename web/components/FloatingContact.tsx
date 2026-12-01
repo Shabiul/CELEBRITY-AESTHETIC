@@ -37,6 +37,7 @@ export default function FloatingContact() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Message us on WhatsApp"
+        title="Message Crown Celebrity Aesthetic on WhatsApp"
         className="flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl active:scale-95"
       >
         <svg viewBox="0 0 24 24" fill="currentColor" className="h-6 w-6">
@@ -48,6 +49,7 @@ export default function FloatingContact() {
       <a
         href={`tel:+${PHONE_INTL}`}
         aria-label={`Call us at +91 ${PHONE_DISPLAY}`}
+        title="Call Crown Celebrity Aesthetic"
         className="flex h-12 w-12 items-center justify-center rounded-full bg-charcoal text-white shadow-lg transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl active:scale-95"
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="h-5 w-5">
